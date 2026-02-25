@@ -1,0 +1,48 @@
+# Telegram Bot
+python-telegram-bot==20.7
+python-telegram-bot[job-queue]==20.7
+
+# RAG and Vector Store
+faiss-cpu==1.8.0
+langchain==0.1.4
+langchain-community==0.0.16
+numpy>=1.24.0
+
+# LLM Provider (только GigaChat)
+gigachat>=0.2.0
+
+# PDF Processing (для анализатора)
+pymupdf>=1.23.0
+
+# Image Processing
+Pillow>=10.0.0
+
+# Data Processing
+markdown==3.5.2
+html2text==2024.2.26
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
+pandas>=2.0.0
+html5lib>=1.1
+python-dotenv==1.0.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# HTTP requests
+requests==2.31.0
+aiohttp==3.9.1
+
+# Utilities
+python-dateutil==2.8.2
+pytz==2023.3
+
+# FastAPI (для интеграции)
+fastapi==0.109.0
+uvicorn==0.27.0
+python-multipart==0.0.6
+
+# Logging and monitoring
+loguru==0.7.2
+
+# Security
+certifi>=2023.7.22

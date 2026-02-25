@@ -1,0 +1,95 @@
+# Environment
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Vector Databases
+chroma_db/
+faiss_db/
+*.index
+*.pkl
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Temporary files
+*.tmp
+temp/
+
+# Old file versions
+*.old
+
+# Curl/HTTP artifacts (empty files from terminal)
+/Accept
+/Authorization
+/Content-Length
+/Content-Type
+/Host
+/User-Agent
+/curl
+/POST
+/python
+
+# Scraped HTML pages
+/p[0-9]*/
+
+# Development notes (local only)
+/CHANGELOG_*.md
+/MIGRATION_*.md
+/FINAL_INSTRUCTIONS.md
+/INSTALL_FAISS.md
+/INTEGRATION_COMPLETE.md
+/MEMORY_OPTIMIZED.md
+/NEXT_STEPS*.md
+/OPTIMIZE_MEMORY.md
+/QUICKSTART*.md
+/SSL_SETUP.md
+/START_*.md
+/SUMMARY.md
+/VISION_INTEGRATION.md
+/setup_guide.md
